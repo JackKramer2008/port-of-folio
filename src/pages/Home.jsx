@@ -4,7 +4,7 @@ function Home() {
     const [clicks, setClicks] = useState(0)
   return (
     <div className="p-8">
-	<img src="/images/me.jpg" className="w-40 rounded-full" />
+	<img src="images/me.jpg" className="w-40 rounded-full" />
       <h1 className="text-5xl font-bold">Your Name</h1>
         <button onClick={() => setClicks(clicks +1)}>
         Clicked (clicks) times

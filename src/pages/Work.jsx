@@ -1,8 +1,11 @@
+import ProjectCard from '../components/ProjectCard'
+import projects from '../data/project'
+
 function Work() {
-  return (
+return (
     <div className="p-8">
-      <h2 className="text-3xl font-bold">Work</h2>
-       <div className="grid grid-cols-2 gap-6">
+        <h2 className="text-3xl font-bold">Work</h2>
+        <div className="grid grid-cols-2 gap-6">
         {projects.map(project => (
           <ProjectCard
             key={project.title}
