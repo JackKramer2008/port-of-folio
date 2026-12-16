@@ -20,6 +20,7 @@ return (
         <Route path="/work" element={<Work />} />
         <Route path="/resume" element={<Resume />} />
   </Routes>
+  <Footer />
   </HashRouter>
 
   </div>
